@@ -1,0 +1,1 @@
+# Заготовка Dockerfile для frontend.

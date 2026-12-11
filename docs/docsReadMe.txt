@@ -1,0 +1,1 @@
+Здесь хранятся диаграммы database-schema.driveio
